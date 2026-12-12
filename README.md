@@ -47,7 +47,7 @@
 
 ---
 
-### 🐍 GitHub Contribution Snake
+### 👾 GitHub Contribution
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/rahulru-dev/rahulru-dev/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
