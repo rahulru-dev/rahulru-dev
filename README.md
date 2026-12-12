@@ -11,7 +11,7 @@
 
 - 🎓 B.E. Computer Science Engineering graduate from Chennai
 - 💡 I like building things that are clean, logical, and actually work
-- 🔭 Currently learning **Full Stack Development** , **Data Structures & Algorithms** and **QA & Test Automation**
+- 🔭 Currently learning **Full Stack Development** , **Data Structures & Algorithms** and **QA Automation**
 - 🌱 Exploring **Development & Testing**
 - 💼 Open to **Full-Time Software Developer/Full Stack Developer** roles in Chennai & Remote
 - 📫 Reach me at: **[Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=rahul.ravichandrann@gmail.com)** · **[LinkedIn](https://www.linkedin.com/in/rahulru-dev/)** · **[Naukri](https://www.naukri.com/mnjuser/profile?id=&altresid)**
